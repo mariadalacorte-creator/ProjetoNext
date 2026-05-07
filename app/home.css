@@ -1,0 +1,54 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background-color: rgb(212, 195, 195);
+}
+
+.cont{
+    background-color: rgb(130, 68, 30);
+}
+
+button{
+    background-color: rgb(187, 125, 86);
+    border-radius: 7px;
+    padding: 5px;
+}
+
+.intro h1{
+    display: flex;
+    justify-content: space-around;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    padding: 15px;
+}
+
+.intro{
+    color: white;
+    padding-left: 30px;
+    font-family:'Courier New', Courier, monospace;
+    
+}
+
+body{
+    background-color: rgb(212, 195, 195);
+}
+
+.textoMarc{
+    color: white;
+    background-color: rgb(141, 91, 0);
+}
+
+.galeria{
+    display: flex; 
+    justify-content: center; 
+    padding: 20px;
+}
+
+.img{
+    padding: 80px;
+    width: 400px;
+    height: 400px;
+    border-radius: 500px;
+}
